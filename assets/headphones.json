@@ -1,0 +1,22 @@
+{
+  "sony": { "drainRate": 0.7 },
+  "samsung": { "drainRate": 0.85 },
+  "apple": { "drainRate": 1.1 },
+  "airpods": { "drainRate": 1.1 },
+  "jbl": { "drainRate": 0.9 },
+  "bose": { "drainRate": 0.65 },
+  "beats": { "drainRate": 1.0 },
+  "lenovo": { "drainRate": 0.95 },
+  "hp": { "drainRate": 0.9 },
+  "dell": { "drainRate": 0.9 },
+  "asus": { "drainRate": 0.9 },
+  "xiaomi": { "drainRate": 0.8 },
+  "redmi": { "drainRate": 0.8 },
+  "oneplus": { "drainRate": 0.85 },
+  "nothing": { "drainRate": 0.8 },
+  "anker": { "drainRate": 0.75 },
+  "soundcore": { "drainRate": 0.75 },
+  "skullcandy": { "drainRate": 0.95 },
+  "logitech": { "drainRate": 0.85 },
+  "generic": { "drainRate": 1.0 }
+}
